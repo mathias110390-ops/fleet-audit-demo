@@ -139,3 +139,7 @@ The reports and messages are in Spanish, because the people who use them work in
 ## Real version
 
 The real pipeline reads SIRENA downloads, the set log, the owner form and the HOJA BASE from Google Sheets, all with official fisheries data. None of that data, nor any vessel name, registration, token or account, is in this repository.
+
+## License
+
+Code released under the MIT License (see LICENSE).
