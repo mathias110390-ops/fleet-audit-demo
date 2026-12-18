@@ -1,0 +1,29 @@
+# Credenciales: nunca se suben
+.gfw_token
+.google_token/
+*.token
+.Renviron
+.httr-oauth
+
+# Sesiones de R
+.RData
+.Rhistory
+.Rproj.user/
+
+# Datos: la demo los genera con generar_datos_demo.R
+SIRENA.xlsx
+LANCES.xlsx
+HP TOTALES.xlsx
+*.xlsx
+!demo_data/**/*.xlsx
+entrada/
+marmap_coord*.csv
+
+# Resultados
+salida/
+fichas/
+~$*
+
+# Archivo temporal que deja marmap al bajar la batimetria
+tmp.tif
+.noaa_no_disponible
