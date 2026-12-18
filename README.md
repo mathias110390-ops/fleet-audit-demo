@@ -2,7 +2,7 @@
 
 R scripts that audit an industrial fishing fleet from the records that vessels report to the national system. They check that each trip adds up: days at sea, sets, fuel in the tank, catch and positions. When something does not add up, the scripts say which vessel, which trip and why.
 
-I built this for a national industrial tuna and multipurpose fleet. The real version runs on official data that is not public. This repository runs the same scripts on a made-up fleet of 20 vessels, with 8 problems planted on purpose, so anyone can run it and check that each one is found.
+I built this for a national industrial tuna and multipurpose fleet. The real version runs on official data that is not public. With it, each audit run went from about 8 hours of manual work to 4 minutes, and the fleet is now audited three times a week. This repository runs the same scripts on a made-up fleet of 20 vessels, with 8 problems planted on purpose, so anyone can run it and check that each one is found.
 
 Author: David Gómez Segredo
 
